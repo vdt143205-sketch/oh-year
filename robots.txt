@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vdt143205-sketch.github.io/oh-year/sitemap.xml
