@@ -1,5 +1,7 @@
 # English Writing Practice – A2 Key (KET)
 
+> **Website:** [A2 Key (KET) English Writing Practice](https://vdt143205-sketch.github.io/oh-year/) — available after GitHub Pages is enabled in repository settings.
+
 A collection of **16 English writing practice tasks** for A2-level learners, including email writing and picture-based story writing. Each task includes the prompt and a suggested answer.
 
 Use this repository to practise everyday communication, organise ideas, and improve basic English writing skills.
